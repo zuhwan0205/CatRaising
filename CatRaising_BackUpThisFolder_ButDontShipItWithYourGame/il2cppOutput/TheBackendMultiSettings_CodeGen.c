@@ -1,0 +1,43 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void ShowOnlyAttribute__ctor_m2C2A84FBB8AEA23AFC623F774FE00C2A6ACCBEFE (void);
+extern void MultiProject__ctor_m3808A7744435AC3DA39415E6BC5C749F363EC602 (void);
+extern void TheBackendMultiSetting__ctor_m84A887F08DBD9874BC632B0D5265A4D7EA4DC784 (void);
+extern void MultiSettingManager__cctor_mBF7C47A18EEA4038C47AFACD7EFF774923F0C0BD (void);
+extern void MultiSettingManager_FindByProjectName_m35DB092D215E5D56B0D4E9DB9A111D02267E1977 (void);
+extern void MultiSettingManager_FindByIndex_m6007BB2C728232BACDC07379877F15B31FDE2470 (void);
+extern void U3CU3Ec__DisplayClass2_0__ctor_m8CE45EE7FAAA86C39A6C94D98AA74DA3AFE4ADAB (void);
+extern void U3CU3Ec__DisplayClass2_0_U3CFindByProjectNameU3Eb__0_m548A22C07786A2670AA2D4AF46E7A256A37FEB9F (void);
+static Il2CppMethodPointer s_methodPointers[8] = 
+{
+	ShowOnlyAttribute__ctor_m2C2A84FBB8AEA23AFC623F774FE00C2A6ACCBEFE,
+	MultiProject__ctor_m3808A7744435AC3DA39415E6BC5C749F363EC602,
+	TheBackendMultiSetting__ctor_m84A887F08DBD9874BC632B0D5265A4D7EA4DC784,
+	MultiSettingManager__cctor_mBF7C47A18EEA4038C47AFACD7EFF774923F0C0BD,
+	MultiSettingManager_FindByProjectName_m35DB092D215E5D56B0D4E9DB9A111D02267E1977,
+	MultiSettingManager_FindByIndex_m6007BB2C728232BACDC07379877F15B31FDE2470,
+	U3CU3Ec__DisplayClass2_0__ctor_m8CE45EE7FAAA86C39A6C94D98AA74DA3AFE4ADAB,
+	U3CU3Ec__DisplayClass2_0_U3CFindByProjectNameU3Eb__0_m548A22C07786A2670AA2D4AF46E7A256A37FEB9F,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_TheBackendMultiSettings_CodeGenModule;
+const Il2CppCodeGenModule g_TheBackendMultiSettings_CodeGenModule = 
+{
+	"TheBackendMultiSettings.dll",
+	8,
+	s_methodPointers,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};
